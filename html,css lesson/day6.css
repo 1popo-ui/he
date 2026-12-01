@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Mogra&display=swap');
+.nav{
+    background-color:black;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:10px;
+
+}
+.logo h1 , .links a{
+    color:rgb(255, 253, 253);
+    padding:20px;
+    text-decoration:none;
+    
+}
+*{
+    margin:0;
+    padding:0;
+    
+}
+.signin button{
+    background-color:rgb(8, 236, 84);
+    color:rgb(12, 12, 12);
+    padding:10px;
+    border-radius:15px;
+    border:none;
+    font-family: "Mogra", system-ui;
+
+    
+
+}
+.logo h1{
+    font-family: "Mogra", system-ui;
+}
+.links a{
+    font-family: "Mogra", system-ui;
+}
+.home{
+    display:flex;
+    width:100%;
+    align-items:center;
+}
+.left{
+    width:50%
+}
+.right{
+    width:50%;
+    
+}
